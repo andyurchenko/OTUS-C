@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-sftpuploadresume.dir/link.d "CMakeFiles/curl-example-sftpuploadresume.dir/sftpuploadresume.c.o" -o sftpuploadresume  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

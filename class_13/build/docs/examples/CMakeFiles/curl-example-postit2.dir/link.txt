@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-postit2.dir/link.d "CMakeFiles/curl-example-postit2.dir/postit2.c.o" -o postit2  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

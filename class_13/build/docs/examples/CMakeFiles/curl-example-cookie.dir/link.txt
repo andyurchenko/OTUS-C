@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-cookie.dir/link.d "CMakeFiles/curl-example-cookie.dir/cookie.c.o" -o cookie  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

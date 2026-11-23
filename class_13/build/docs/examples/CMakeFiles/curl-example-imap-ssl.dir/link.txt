@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-imap-ssl.dir/link.d "CMakeFiles/curl-example-imap-ssl.dir/imap-ssl.c.o" -o imap-ssl  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

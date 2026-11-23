@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-default-scheme.dir/link.d "CMakeFiles/curl-example-default-scheme.dir/default-scheme.c.o" -o default-scheme  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcurltool.a CMakeFiles/curltool.dir/Unity/unity_0_c.c.o
+/usr/bin/ranlib libcurltool.a

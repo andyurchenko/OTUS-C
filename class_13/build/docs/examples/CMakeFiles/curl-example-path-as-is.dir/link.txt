@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-path-as-is.dir/link.d "CMakeFiles/curl-example-path-as-is.dir/path-as-is.c.o" -o path-as-is  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

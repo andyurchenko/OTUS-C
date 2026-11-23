@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-pop3-retr.dir/link.d "CMakeFiles/curl-example-pop3-retr.dir/pop3-retr.c.o" -o pop3-retr  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

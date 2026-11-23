@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-imap-delete.dir/link.d "CMakeFiles/curl-example-imap-delete.dir/imap-delete.c.o" -o imap-delete  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0
