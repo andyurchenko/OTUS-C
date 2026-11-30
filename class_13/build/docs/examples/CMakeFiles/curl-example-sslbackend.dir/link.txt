@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-sslbackend.dir/link.d "CMakeFiles/curl-example-sslbackend.dir/sslbackend.c.o" -o sslbackend  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-aws-sigv4.dir/link.d "CMakeFiles/curl-example-aws-sigv4.dir/aws-sigv4.c.o" -o aws-sigv4  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-log_failed_transfers.dir/link.d "CMakeFiles/curl-example-log_failed_transfers.dir/log_failed_transfers.c.o" -o log_failed_transfers  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

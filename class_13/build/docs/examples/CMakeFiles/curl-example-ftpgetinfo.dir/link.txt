@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-ftpgetinfo.dir/link.d "CMakeFiles/curl-example-ftpgetinfo.dir/ftpgetinfo.c.o" -o ftpgetinfo  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

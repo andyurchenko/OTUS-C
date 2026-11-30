@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-ipv6.dir/link.d "CMakeFiles/curl-example-ipv6.dir/ipv6.c.o" -o ipv6  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0

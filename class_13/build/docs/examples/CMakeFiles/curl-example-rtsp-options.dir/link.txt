@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/curl-example-rtsp-options.dir/link.d "CMakeFiles/curl-example-rtsp-options.dir/rtsp-options.c.o" -o rtsp-options  -Wl,-rpath,/home/admn/Edu/C/curl/build/lib ../../lib/libcurl.so.4.8.0
